@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Set Your Daily Budget"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Monday -->
+        <EditText
+            android:id="@+id/inputMonday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Monday"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Tuesday -->
+        <EditText
+            android:id="@+id/inputTuesday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tuesday"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Wednesday -->
+        <EditText
+            android:id="@+id/inputWednesday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Wednesday"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Thursday -->
+        <EditText
+            android:id="@+id/inputThursday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Thursday"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Friday -->
+        <EditText
+            android:id="@+id/inputFriday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Friday"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Saturday -->
+        <EditText
+            android:id="@+id/inputSaturday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saturday"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
